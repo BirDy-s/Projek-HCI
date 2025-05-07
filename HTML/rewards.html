@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MR.COFFEE | Rewards</title>
+  <link rel="stylesheet" href="../CSS/styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rewards.html" class="active">Rewards</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="download-apps" aria-label="Download MR.COFFEE App">
+      <h2>Download Our App</h2>
+      <div class="app-buttons">
+        <a href="https://play.google.com/store" target="_blank" class="download-btn google-play" role="button" tabindex="0">
+          <span class="btn-icon">▶️</span> Google Play Store
+        </a>
+        <a href="https://www.apple.com/app-store/" target="_blank" class="download-btn app-store" role="button" tabindex="0">
+          <span class="btn-icon">🍎</span> Apple App Store
+        </a>
+      </div>
+    </section>
+    <section class="rewards-list" aria-labelledby="rewards-list-heading">
+      <h2 id="rewards-list-heading">Rewards & Promotions</h2>
+      <article class="reward-item" tabindex="0">
+        <img src="images/reward1.jpg" alt="Free Coffee Stamp Card" />
+        <h3>Free Coffee Stamp</h3>
+        <p>Earn a free coffee after 10 purchases. Keep sipping and collecting!</p>
+        <button class="download-popup-btn promo-btn" type="button">Claim Promo</button>
+      </article>
+      <article class="reward-item" tabindex="0">
+        <img src="images/reward2.jpg" alt="Holiday Special Discount" />
+        <h3>Holiday Special</h3>
+        <p>Get 20% off during our holiday period. Celebrate with a warm cup!</p>
+        <button class="download-popup-btn promo-btn" type="button">Claim Promo</button>
+      </article>
+      <article class="reward-item" tabindex="0">
+        <img src="images/reward3.jpg" alt="Buy One Get One Free" />
+        <h3>Buy One Get One</h3>
+        <p>Enjoy a buy one get one free offer on selected drinks every Wednesday.</p>
+        <button class="download-popup-btn promo-btn" type="button">Claim Promo</button>
+      </article>
+      <article class="reward-item" tabindex="0">
+        <img src="images/reward4.jpg" alt="Birthday Treat" />
+        <h3>Birthday Treat</h3>
+        <p>Celebrate your birthday month with a complimentary coffee on us!</p>
+        <button class="download-popup-btn promo-btn" type="button">Claim Promo</button>
+      </article>
+      <article class="reward-item" tabindex="0">
+        <img src="images/reward5.jpg" alt="Early Bird Discount" />
+        <h3>Early Bird Discount</h3>
+        <p>Get 15% off between 6 AM and 9 AM every Monday to Friday.</p>
+        <button class="download-popup-btn promo-btn" type="button">Claim Promo</button>
+      </article>
+    </section>
+  </main>
+  <div id="popup" class="popup" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="popup-message">
+    <div class="popup-content">
+      <button id="close-popup" aria-label="Close popup">&times;</button>
+      <p id="popup-message">Please download MR.COFFEE app to claim this reward!</p>
+      <a href="https://play.google.com/store" target="_blank" class="download-btn google-play">Google Play Store</a>
+      <a href="https://www.apple.com/app-store/" target="_blank" class="download-btn app-store">Apple App Store</a>
+    </div>
+  </div>
+  <script src="../JS/script.js"></script>
+</body>
+<footer>
+  &copy; 2025 MR.COFFEE. All rights reserved.
+</footer>
+</html>

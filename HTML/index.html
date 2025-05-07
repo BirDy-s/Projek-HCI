@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MR.COFFEE | Home</title>
+  <link rel="stylesheet" href="../CSS/styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="banner" aria-label="Main Banner">
+      <h4 class="slogan">Make All Taste Coffee Every Day</h4>
+      <img src="images/banner-coffee.jpg" alt="Cup of freshly brewed coffee" />
+    </section>
+    <section class="most-ordered" aria-labelledby="most-ordered-heading">
+      <h2 id="most-ordered-heading">Most Ordered</h2>
+      <div class="product-list">
+        <article class="product" tabindex="0" data-product="Espresso" data-price="3.50">
+          <img src="images/espresso.jpg" alt="Espresso Cup" />
+          <h3>Espresso</h3>
+          <p>$3.50</p>
+          <button class="btn-view-menu" type="button" onclick="location.href='menu.html'">View Menu</button>
+        </article>
+        <article class="product" tabindex="0" data-product="Cappuccino" data-price="4.00">
+          <img src="images/cappuccino.jpg" alt="Cappuccino Cup" />
+          <h3>Cappuccino</h3>
+          <p>$4.00</p>
+          <button class="btn-view-menu" type="button" onclick="location.href='menu.html'">View Menu</button>
+        </article>
+        <article class="product" tabindex="0" data-product="Chocolate Frappe" data-price="4.50">
+          <img src="images/frappe.jpg" alt="Chocolate Frappe" />
+          <h3>Chocolate Frappe</h3>
+          <p>$4.50</p>
+          <button class="btn-view-menu" type="button" onclick="location.href='menu.html'">View Menu</button>
+        </article>
+        <article class="product" tabindex="0" data-product="Classic Brewed" data-price="3.75">
+          <img src="images/brewed.jpg" alt="Classic Brewed Coffee" />
+          <h3>Classic Brewed</h3>
+          <p>$3.75</p>
+          <button class="btn-view-menu" type="button" onclick="location.href='menu.html'">View Menu</button>
+        </article>
+        <article class="product" tabindex="0" data-product="Buttery Croissant" data-price="2.75">
+          <img src="images/bread.jpg" alt="Buttery Croissant" />
+          <h3>Buttery Croissant</h3>
+          <p>$2.75</p>
+          <button class="btn-view-menu" type="button" onclick="location.href='menu.html'">View Menu</button>
+        </article>
+      </div>
+    </section>
+    <section class="reward-promo" aria-labelledby="reward-promo-heading">
+      <h2 id="reward-promo-heading">Featured Reward</h2>
+      <img src="images/reward1.jpg" alt="Coffee reward card" />
+      <h3>Free Coffee for Every 10 Purchases</h3>
+      <p>Collect 10 stamps and enjoy a free coffee on us!</p>
+      <button class="btn-check-rewards" type="button" onclick="location.href='rewards.html'">Check Rewards</button>
+    </section>
+    <section class="ceo-founder" aria-labelledby="ceo-founder-heading">
+      <img src="images/founder.jpg" alt="Portrait of Susanto Liman, founder and CEO" />
+      <div>
+        <h2 id="ceo-founder-heading">Meet Our Founder</h2>
+        <h3>Susanto Liman</h3>
+        <p>Barista turned entrepreneur with a dream of connecting people through coffee.</p>
+        <button class="btn-learn-more" type="button" onclick="location.href='about.html'">Learn More</button>
+      </div>
+    </section>
+  </main>
+  <script src="../JS/script.js"></script>
+</body>
+<footer>
+  &copy; 2025 MR.COFFEE. All rights reserved.
+</footer>
+</html>
