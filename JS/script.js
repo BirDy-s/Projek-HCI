@@ -194,5 +194,3 @@ document.addEventListener('DOMContentLoaded', () => {
     orderForm.reset();
   });
 });
-
-AKU BENCI HCI
