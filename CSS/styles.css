@@ -329,10 +329,10 @@ section:hover {
 .reward-promo::before {
   content: "☕";
   position: absolute;
-  font-size: 16rem;
+  font-size: 6rem;
   text-shadow: 5px 7px 15px #824f2670;
-  top: 35px;
-  left: -15px;
+  top: 20px;
+  left: 160px;
   color: #d4a37344;
   pointer-events: none;
   user-select: none;
