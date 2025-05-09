@@ -397,6 +397,23 @@ section:hover {
   color: #532f02;
   transform: scale(1.08);
 }
+.promo-btn{
+  margin-bottom: 3rem;
+  background: linear-gradient(45deg, #b78832, #6f4e37);
+  color: white;
+  border-radius: 50px;
+  padding: 0.85rem 2.4rem;
+  border: none;
+  position: relative;
+  font-weight: 500;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  box-shadow: 3px 8px 15px #8f622baa;
+}
+.promo-btn:hover {
+  transform: scale(1.05);
+}
 /* == CEO & Founder Section with offset shadows for "sketch" look == */
 .ceo-founder {
   display: flex;
@@ -919,9 +936,6 @@ footer {
 .footer-content .socials a:hover {
   text-decoration: underline;
 }
-
-
-
 
 /* == Responsive media queries with decorative tweaks == */
 @media screen and (max-width: 768px) {
