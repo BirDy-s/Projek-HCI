@@ -260,7 +260,6 @@ section:hover {
 .product img,
 .menu-item img {
   width: 100%;
-  height: 210px;  /* Increased from 160px */
   object-fit: cover;
   border-radius: 50% 20% 40% 30% / 70% 40% 20% 70%;
   filter: drop-shadow(1px 2px 3px #a17740aa);
@@ -373,6 +372,15 @@ section:hover {
   transform: scale(1.07) rotate(-2deg);
   cursor: grab;
 }
+.reward-item img{
+  margin: 1.75rem auto 2rem;
+  max-width: 100%; 
+  height: auto;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 20px 35px #754c1018;
+}
+
 .reward-promo button {
   background-color: #fff;
   color: #6f4e37;
@@ -661,7 +669,6 @@ section:hover {
 }
 .menu-item img {
   width: 100%;
-  height: 165px;
   object-fit: cover;
   border-bottom: 3px solid #d4a373;
   border-radius: 20px 20px 0 0 / 50% 25% 0 0;
@@ -672,7 +679,7 @@ section:hover {
   transform: scale(1.1) rotate(-1deg);
 }
 .menu-item h3 {
-  margin: 1rem 1.2rem 0.2rem;
+  margin: 1.5rem 1.2rem 0.2rem;
   font-weight: 800;
   color: var(--color-primary-dark);
   font-family: 'Georgia', serif;
@@ -790,6 +797,7 @@ section:hover {
   filter: blur(25px);
   transform: scale(1.05);
 }
+
 /* Coffee ring styling */
 form#order-form {
   max-width: 820px;
@@ -937,7 +945,6 @@ footer {
   text-decoration: underline;
 }
 
-/* == Responsive media queries with decorative tweaks == */
 @media screen and (max-width: 768px) {
   body {
     background-position: bottom right;
