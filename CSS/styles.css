@@ -933,7 +933,12 @@ form#order-form button[type="submit"] {
     background 0.4s ease,
     box-shadow 0.4s ease,
     transform 0.3s ease;
+
+  display: block;
+  margin: 2rem auto 0;
+  text-align: center;
 }
+
 form#order-form button[type="submit"]:hover {
   background: linear-gradient(135deg, #d4a373, #6f4e37);
   box-shadow:
@@ -941,7 +946,6 @@ form#order-form button[type="submit"]:hover {
     inset 0 0 50px #f5db7bcc;
   transform: scale(1.08);
 }
-
 
 /* Footer adjustment*/
 footer {
@@ -976,6 +980,12 @@ footer {
 }
 
 @media screen and (max-width: 768px) {
+  header {
+    position: static;
+    top: unset;
+    z-index: auto;
+    box-shadow: none; /* optional: remove shadow */
+  }
   body {
     background-position: bottom right;
     background-size: 120px 120px;
@@ -1023,11 +1033,14 @@ footer {
   }
   nav ul {
     flex-direction: column;
-    gap: 0.9rem;
-    padding: 0 1.5rem;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem;
   }
+
   nav ul li a {
-    font-size: 1.25rem;
+    font-size: 1rem;
+    padding: 0.4rem 0;
   }
   .product-list, .menu-list {
     grid-template-columns: 1fr;
