@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ORDER PAGE LOGIC
   const orderForm = document.getElementById('order-form');
-  if(!orderForm) return; // skip if not order page
+  if(!orderForm) return; 
 
   const totalPriceField = document.getElementById('total-price');
   const orderSummary = document.getElementById('order-summary');
@@ -114,34 +114,73 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let cart = getOrderCart();
 
-  function renderOrderSummary() {
-    orderSummary.innerHTML = '';
-    if(Object.keys(cart).length === 0){
-      orderSummary.innerHTML = '<p>Your cart is empty. Please add items from the menu.</p>';
-      totalPriceField.value = '0.00';
-      return;
-    }
-    const list = document.createElement('ul');
-    list.className = 'order-list';
-    Object.entries(cart).forEach(([name, data]) => {
-      const li = document.createElement('li');
-      li.textContent = `${name} x ${data.quantity} — $${(data.price * data.quantity).toFixed(2)}`;
-      list.appendChild(li);
-    });
-    orderSummary.appendChild(list);
+function renderOrderSummary() {
+  orderSummary.innerHTML = '';
+  if (Object.keys(cart).length === 0) {
+    orderSummary.innerHTML = '<p>Your cart is empty. Please add items from the menu.</p>';
+    totalPriceField.value = '0.00';
+    return;
   }
+
+  const list = document.createElement('ul');
+  list.className = 'order-list';
+
+  Object.entries(cart).forEach(([name, data]) => {
+    const li = document.createElement('li');
+    li.innerHTML = `
+      ${name} x ${data.quantity} — $${(data.price * data.quantity).toFixed(2)}
+      <button class="remove-btn" aria-label="Remove ${name} from order">Remove</button>
+    `;
+
+    li.querySelector('.remove-btn').addEventListener('click', () => {
+      delete cart[name];
+      saveOrderCart(cart);
+      renderOrderSummary();
+      updateTotalPrice();
+    });
+
+    list.appendChild(li);
+  });
+
+  orderSummary.appendChild(list);
+}
 
   function getCartBaseTotal() {
     return Object.values(cart).reduce((sum, item) => sum + item.price * item.quantity, 0);
   }
 
   function updateTotalPrice() {
-    const selectedAddons = Array.from(orderForm.querySelectorAll('input[name="addons"]:checked'));
-    const addOnsTotal = selectedAddons.reduce((sum, cb) => sum + (addOnPrices[cb.value] || 0), 0);
     const baseTotal = getCartBaseTotal();
-    const total = baseTotal + addOnsTotal;
+    const addonInputs = orderForm.querySelectorAll('input[type="number"][name^="addons"]');
+    let addonsTotal = 0;
+
+    addonInputs.forEach(input => {
+      const qty = parseInt(input.value) || 0;
+      const label = input.previousElementSibling.textContent;
+      if (label.includes("Extra Shot")) addonsTotal += qty * 1.5;
+      else if (label.includes("Soy Milk")) addonsTotal += qty * 0.75;
+      else if (label.includes("Whipped Cream")) addonsTotal += qty * 1.0;
+    });
+
+    const total = baseTotal + addonsTotal;
     totalPriceField.value = total.toFixed(2);
   }
+
+  const noneAddon = document.getElementById('none-addon');
+    noneAddon.addEventListener('change', () => {
+    const isChecked = noneAddon.checked;
+    const addonInputs = orderForm.querySelectorAll('input[type="number"][name^="addons"]');
+    addonInputs.forEach(input => {
+      input.disabled = isChecked;
+      if (isChecked) input.value = 0;
+    });
+    updateTotalPrice();
+  });
+
+  orderForm.querySelectorAll('input[type="number"][name^="addons"]').forEach(input => {
+    input.addEventListener('input', updateTotalPrice);
+  });
+
 
   orderForm.querySelectorAll('input[name="addons"]').forEach(input => {
     input.addEventListener('change', updateTotalPrice);
@@ -156,7 +195,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const name = orderForm.name.value.trim();
     const email = orderForm.email.value.trim();
     const address = orderForm.address.value.trim();
-    const addons = Array.from(orderForm.querySelectorAll('input[name="addons"]:checked'));
+    const addonInputs = orderForm.querySelectorAll('input[type="number"][name^="addons"]');
+    const noneAddon = document.getElementById('none-addon');
+
 
     if(Object.keys(cart).length === 0) {
       alert("⚠️ Your cart is empty. Please add items from the menu before placing the order.");
@@ -177,8 +218,9 @@ document.addEventListener('DOMContentLoaded', () => {
       orderForm.address.focus();
       return;
     }
-    if(addons.length === 0) {
-      alert("☕ Please select at least one add-on to enhance your coffee!");
+    const hasAddonQty = Array.from(addonInputs).some(input => parseInt(input.value) > 0);
+    if (!hasAddonQty && !noneAddon.checked) {
+      alert("☕ Please select at least one add-on or check 'None'.");
       return;
     }
     const totalPrice = parseFloat(totalPriceField.value);
