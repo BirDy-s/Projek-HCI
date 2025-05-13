@@ -197,6 +197,7 @@ function renderOrderSummary() {
     const address = orderForm.address.value.trim();
     const addonInputs = orderForm.querySelectorAll('input[type="number"][name^="addons"]');
     const noneAddon = document.getElementById('none-addon');
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 
     if(Object.keys(cart).length === 0) {
@@ -208,7 +209,7 @@ function renderOrderSummary() {
       orderForm.name.focus();
       return;
     }
-    if(!email.includes('@') || !email.includes('.')) {
+    if(!emailRegex.test(email)) {
       alert("📧 Please enter a valid email address.");
       orderForm.email.focus();
       return;
