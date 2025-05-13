@@ -101,7 +101,7 @@ nav ul {
   list-style: none;
   margin: 0;
   padding: 0 2rem;        
-  gap: 1.8rem;            
+  gap: 1rem;            
   flex-wrap: wrap;        
 }
 
@@ -251,7 +251,7 @@ section:hover {
   object-fit: cover;
   border-radius: 50% 20% 40% 30% / 70% 40% 20% 70%;
   filter: drop-shadow(1px 2px 3px #a17740aa);
-  margin-bottom: 1rem;
+  margin-bottom: 3rem;
   transition: transform 0.5s ease;
 }
 .product:hover img {
@@ -921,7 +921,6 @@ form#order-form button[type="submit"] {
     background 0.4s ease,
     box-shadow 0.4s ease,
     transform 0.3s ease;
-
   display: block;
   margin: 2rem auto 0;
   text-align: center;
@@ -999,7 +998,7 @@ img {
     font-size: 0.85rem;
   }
   nav ul li a {
-    padding: 0.75rem 0;
+    padding: 0.25rem 0;
     text-align: center;
     white-space: normal;
   }
@@ -1069,16 +1068,21 @@ img {
   /* Buttons: full width */
   .product button,
   .add-order-btn,
-  .order-btn,
   .reward-promo button,
   .download-btn,
   .promo-btn {
-    width: 100%;
-    font-size: 1.15rem;
+    width: 60%;
+    font-size: 1rem;
     border-radius: 30px;
     margin: 0;
   }
-
+  .order-btn{
+    width: 80%;
+    font-size: 1rem;
+    border-radius: 30px;
+    margin-bottom: 50px;
+    margin-top: 40px;
+  }
   /* CEO Founder Section */
   .ceo-founder {
     flex-direction: column;
@@ -1146,5 +1150,31 @@ img {
   #close-popup {
     top: 10px;
     right: 10px;
+  }
+
+  footer {
+    padding: 1rem 0.7rem;
+    font-size: 12px; 
+  }
+
+  .footer-content h3 {
+    font-size: 18px; 
+    margin-bottom: 0.4rem;
+  }
+
+  .footer-content p {
+    margin: 0.25rem 0;
+  }
+
+  .footer-content .socials {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+
+  .footer-content .socials a {
+    margin: 0; 
+    font-size: 14px;
   }
 }
