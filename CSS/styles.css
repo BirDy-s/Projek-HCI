@@ -146,7 +146,7 @@ nav ul li a.active::after {
   align-items: center;
   padding: 5rem 2rem 6rem;
   gap: 3rem;
-  max-width: 1200px;
+  max-width: 1000px;
   margin: 2rem auto;
   background: #fff5e7;
   border-radius: 60px 10px 60px 10px / 40px 70px 40px 70px;
@@ -174,7 +174,8 @@ nav ul li a.active::after {
 .banner img {
   flex: 1;
   border-radius: 20px 50px 20px 50px / 30% 70% 30% 70%;
-  max-height: 370px;
+  max-height: 250px;
+  width: 100%;
   object-fit: cover;
   box-shadow: 0 8px 20px rgba(111, 78, 55, 0.4);
   filter: drop-shadow(1px 2px 2px #b0783f99);
@@ -986,6 +987,9 @@ footer {
     z-index: auto;
     box-shadow: none; /* optional: remove shadow */
   }
+  #main-navbar {
+    transform: translateY(0) !important;
+  }
   body {
     background-position: bottom right;
     background-size: 120px 120px;
@@ -1033,9 +1037,8 @@ footer {
   }
   nav ul {
     flex-direction: column;
-    align-items: center;
     gap: 1rem;
-    padding: 0.5rem;
+    padding: 1.5rem;
   }
 
   nav ul li a {
@@ -1051,7 +1054,7 @@ footer {
   .reward-promo button {
     width: 100%;
   }
-.order-list li {
+  .order-list li {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.5rem;
@@ -1084,13 +1087,13 @@ footer {
     padding: 14px 0;
   }
 
-    footer {
-      font-size: 12px;
-      padding: 1rem;
-    }
+  footer {
+    font-size: 12px;
+    padding: 1rem;
+  }
   
-    .footer-content h3 {
-      font-size: 18px;
-    }
+  .footer-content h3 {
+    font-size: 18px;
+  }
   }
 
