@@ -556,11 +556,10 @@ section:hover {
   font-weight: 700;
   letter-spacing: 0.03em;
 }
-/* Popup buttons like main buttons but contrasting */
-/* Buttons container so buttons can be spaced */
+/* Popup buttons like main buttons */
 .popup-content .download-buttons {
   display: inline-flex;
-  gap: 1.5rem; /* Space between buttons */
+  gap: 1.5rem; 
   justify-content: center;
   flex-wrap: wrap;
 }
