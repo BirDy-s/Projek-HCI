@@ -11,7 +11,6 @@
   --font-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   --font-serif: 'Tekton Pro', serif;
   --transition: 0.35s ease;
-  --coffee-stain: url('data:image/svg+xml;utf8,<svg width="150" height="150" xmlns="http://www.w3.org/2000/svg"><circle cx="75" cy="75" r="72" stroke="%236f4e37" stroke-width="6" fill="none" stroke-opacity="0.15"/></svg>'); /* subtle stain*/
 }
 
 * {
@@ -24,8 +23,6 @@ body {
   color: var(--color-text);
   line-height: 1.15;
   font-size: 18px;
-  background-image: var(--coffee-stain);
-  background-repeat: no-repeat;
   background-position: bottom right;
   background-size: 200px 200px;
   text-align: justify;
