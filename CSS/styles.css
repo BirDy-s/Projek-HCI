@@ -1,4 +1,4 @@
-/* == Variables == */
+/*  Variables  */
 :root {
   --color-bg: #fff8f2;
   --color-text: #3b2f2f;
@@ -64,7 +64,7 @@ a {
   font-style: italic;
 }
 
-/* == Header/Nav with coffee bean icon decoration == */
+/* Header/Nav with coffee bean icon decoration  */
 header {
   background-color: var(--color-primary);
   padding: 1rem 0 1.2rem;
@@ -125,7 +125,7 @@ nav ul li a.active {
   color: var(--color-primary-dark);
 }
 
-/* == Banner: asymmetrical with decorative shape behind image == */
+/* Banner Home Page */
 .banner {
   display: flex;
   align-items: center;
@@ -179,7 +179,7 @@ nav ul li a.active {
   letter-spacing: 0.07em;
   user-select: none;
 }
-/* == Section defaults updated to lifted card style == */
+/* Shaped container section */
 section {
   max-width: 820px;
   margin: 3rem auto;
@@ -198,7 +198,7 @@ section:hover {
     12px 12px 30px #a97c3caa,
     -12px -12px 30px #fbeaa383;
 }
-/* == Most Ordered Section Decorated == */
+/*  Most Ordered Section Decorated  */
 .most-ordered h2 {
   font-size: 2.4rem;
   margin-bottom: 1.2rem;
@@ -296,7 +296,7 @@ section:hover {
   text-shadow: 1px 1px 2px #5e4105;
   transform: scale(1.07);
 }
-/* == Reward Promo Section - bold with swirl behind == */
+/* Reward Promo Section  */
 .reward-promo {
   background: linear-gradient(135deg, #6f4e37, #d4a373);
   color: #fcf7f0cc;
@@ -408,7 +408,7 @@ section:hover {
 .promo-btn:hover {
   transform: scale(1.05);
 }
-/* == CEO & Founder Section with offset shadows for "sketch" look == */
+/* CEO & Founder Section */
 .ceo-founder {
   display: flex;
   align-items: center;
@@ -756,7 +756,7 @@ section:hover {
   text-shadow: 1px 1px 2px #5e4105;
   transform: scale(1.05);
 }
-/* Revealing the order*/
+/* Revealing the order */
 .cart-icon-count {
   background-color: var(--color-accent);
   color: var(--color-primary-dark);
@@ -787,7 +787,7 @@ section:hover {
   user-select: none;
   position: relative;
   overflow: hidden;
-  transition: background-color 0.5s ease, box-shadow 0.5s ease, color 0.5s ease; /* Smooth transition */
+  transition: background-color 0.5s ease, box-shadow 0.5s ease, color 0.5s ease;
 }
 .order-btn::before {
   content: "";
@@ -818,7 +818,7 @@ section:hover {
   transform: scale(1.05);
 }
 
-/*Order Summary dan Remove*/
+/* Order Summary dan Remove */
 .order-list li {
   display: flex;
   align-items: center;
@@ -849,7 +849,7 @@ section:hover {
   box-shadow: 4px 6px 14px #5c1616bb, inset 0 0 12px #ffccccaa;
 }
 
-/*Form Order*/
+/* Form Order */
 form#order-form {
   max-width: 820px;
   margin: 3rem auto 6rem;
