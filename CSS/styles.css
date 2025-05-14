@@ -484,6 +484,28 @@ section:hover {
   box-shadow: 0 10px 20px #b77c18cc;
   transform: scale(1.07);
 }
+
+/* Download App image icon*/
+.app-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.8rem;
+  margin: 2rem 0;
+}
+
+.app-badge {
+  width: 250px;
+  height: auto;
+  user-select: none;
+  transition: transform 0.3s ease;
+}
+
+.app-badge:hover,
+.app-badge:focus {
+  transform: scale(1.05);
+  outline: none;
+}
+
 /* == Popup modal enhanced == */
 .popup {
   position: fixed;
@@ -556,10 +578,10 @@ section:hover {
   font-weight: 700;
   letter-spacing: 0.03em;
 }
-/* Popup buttons like main buttons */
+/* Popup buttons */
 .popup-content .download-buttons {
   display: inline-flex;
-  gap: 1.5rem; 
+  gap: 1.5rem;
   justify-content: center;
   flex-wrap: wrap;
 }
@@ -1126,7 +1148,17 @@ img {
     font-size: 1.2rem;
     padding: 0.85rem 2rem;
   }
+  /* Download app icon*/
+  .app-buttons {
+    flex-direction: row;
+    gap: 0.5rem;
+    margin: 1.5rem 0;
+  }
 
+  .app-badge {
+    width: 200px; 
+    margin: 0 auto;
+  }
   /* Reward Promo Section */
   .reward-promo {
     padding: 2.5rem 1.5rem 3rem 1.5rem;
