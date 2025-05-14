@@ -27,6 +27,7 @@
     <button class="filter-btn active" data-filter="all" type="button" aria-pressed="true">All</button>
     <button class="filter-btn" data-filter="espresso" type="button" aria-pressed="false">Espresso</button>
     <button class="filter-btn" data-filter="frappe" type="button" aria-pressed="false">Frappe</button>
+    <button class="filter-btn" data-filter="latte" type="button" aria-pressed="false">Latte</button>
     <button class="filter-btn" data-filter="brewed" type="button" aria-pressed="false">Brewed</button>
     <button class="filter-btn" data-filter="bread" type="button" aria-pressed="false">Bread</button>
   </nav>
@@ -47,6 +48,14 @@
       <input type="number" id="qty-cappuccino" name="qty" min="0" value="0" class="qty-input" />
       <button class="add-order-btn" type="button">Add to Order</button>
     </article>
+    <article class="menu-item" data-type="espresso" data-price="3.25" tabindex="0">
+      <img src="../Asset/Americano.png" alt="Americano Coffee" />
+      <h3>Americano</h3>
+      <p>$3.25</p>
+      <label for="qty-americano" class="qty-label">Qty:</label>
+      <input type="number" id="qty-americano" name="qty" min="0" value="0" class="qty-input" />
+      <button class="add-order-btn" type="button">Add to Order</button>
+    </article>
     <article class="menu-item" data-type="frappe" data-price="4.50" tabindex="0">
       <img src="../Asset/Frappe.png" alt="Chocolate Frappe" />
       <h3>Chocolate Frappe</h3>
@@ -63,12 +72,52 @@
       <input type="number" id="qty-vanillafrappe" name="qty" min="0" value="0" class="qty-input" />
       <button class="add-order-btn" type="button">Add to Order</button>
     </article>
+    <article class="menu-item" data-type="latte" data-price="4.00" tabindex="0">
+      <img src="../Asset/Latte.png" alt="Latte Cup" />
+      <h3>Latte</h3>
+      <p>$4.00</p>
+      <label for="qty-latte" class="qty-label">Qty:</label>
+      <input type="number" id="qty-latte" name="qty" min="0" value="0" class="qty-input" />
+      <button class="add-order-btn" type="button">Add to Order</button>
+    </article>
+    <article class="menu-item" data-type="latte" data-price="4.50" tabindex="0">
+      <img src="../Asset/MatchaLatte.png" alt="Matcha Latte Cup" />
+      <h3>Matcha Latte</h3>
+      <p>$4.50</p>
+      <label for="qty-matcha-latte" class="qty-label">Qty:</label>
+      <input type="number" id="qty-matcha-latte" name="qty" min="0" value="0" class="qty-input" />
+      <button class="add-order-btn" type="button">Add to Order</button>
+    </article>
     <article class="menu-item" data-type="brewed" data-price="3.75" tabindex="0">
       <img src="../Asset/Classic.png" alt="Classic Brewed Coffee" />
       <h3>Classic Brewed</h3>
       <p>$3.75</p>
       <label for="qty-brewed" class="qty-label">Qty:</label>
       <input type="number" id="qty-brewed" name="qty" min="0" value="0" class="qty-input" />
+      <button class="add-order-btn" type="button">Add to Order</button>
+    </article>
+    <article class="menu-item" data-type="brewed" data-price="4.25" tabindex="0">
+      <img src="../Asset/DarkRoast.png" alt="Dark Roast Brewed Coffee" />
+      <h3>Dark Roast</h3>
+      <p>$4.25</p>
+      <label for="qty-darkroast" class="qty-label">Qty:</label>
+      <input type="number" id="qty-darkroast" name="qty" min="0" value="0" class="qty-input" />
+      <button class="add-order-btn" type="button">Add to Order</button>
+    </article>
+    <article class="menu-item" data-type="bread" data-price="3.75" tabindex="0">
+      <img src="../Asset/Tart.png" alt="Tarts" />
+      <h3>Berries Tart</h3>
+      <p>$3.75</p>
+      <label for="qty-tarts" class="qty-label">Qty:</label>
+      <input type="number" id="qty-tarts" name="qty" min="0" value="0" class="qty-input" />
+      <button class="add-order-btn" type="button">Add to Order</button>
+    </article>
+    <article class="menu-item" data-type="bread" data-price="4.50" tabindex="0">
+      <img src="../Asset/Cromboloni.png" alt="Cromboloni Pastry" />
+      <h3>Chocromboloni</h3>
+      <p>$4.50</p>
+      <label for="qty-cromboloni" class="qty-label">Qty:</label>
+      <input type="number" id="qty-cromboloni" name="qty" min="0" value="0" class="qty-input" />
       <button class="add-order-btn" type="button">Add to Order</button>
     </article>
     <article class="menu-item" data-type="bread" data-price="2.75" tabindex="0">

@@ -249,7 +249,7 @@ section:hover {
   object-fit: cover;
   border-radius: 50% 20% 40% 30% / 70% 40% 20% 70%;
   filter: drop-shadow(1px 2px 3px #a17740aa);
-  margin-bottom: 3rem;
+  margin-bottom: 1rem;
   transition: transform 0.5s ease;
 }
 .product:hover img {
@@ -491,7 +491,7 @@ section:hover {
 }
 
 .app-badge {
-  width: 250px;
+  width: 200px;
   height: auto;
   user-select: none;
   transition: transform 0.3s ease;
@@ -602,7 +602,7 @@ section:hover {
   border-bottom-color: #a37644;
   outline: none;
 }
-/* Menu Bar: pill style with animated underline and shadows */
+/* Menu Bar */
 .menu-bar {
   max-width: 900px;
   margin: 2.25rem auto 3.8rem;
@@ -756,7 +756,20 @@ section:hover {
   text-shadow: 1px 1px 2px #5e4105;
   transform: scale(1.05);
 }
-/* Order button - stylish with embedded swirl shape */
+/* Revealing the order*/
+.cart-icon-count {
+  background-color: var(--color-accent);
+  color: var(--color-primary-dark);
+  border-radius: 50%;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-left: 0.25rem;
+  user-select: none;
+  vertical-align: middle;
+  padding: 10px;
+}
+
+/* Order button on Menu Page */
 .order-btn {
   display: block; 
   margin: 0 auto 5rem;
@@ -805,6 +818,7 @@ section:hover {
   transform: scale(1.05);
 }
 
+/*Order Summary dan Remove*/
 .order-list li {
   display: flex;
   align-items: center;
@@ -813,7 +827,6 @@ section:hover {
   border-bottom: 1px dashed #c9a06d;
   font-family: var(--font-serif)
 }
-
 .remove-btn {
   background: linear-gradient(45deg, var(--color-primary-dark));
   color: #fff8f2;
@@ -835,6 +848,8 @@ section:hover {
   transform: scale(1.05);
   box-shadow: 4px 6px 14px #5c1616bb, inset 0 0 12px #ffccccaa;
 }
+
+/*Form Order*/
 form#order-form {
   max-width: 820px;
   margin: 3rem auto 6rem;
@@ -1084,6 +1099,11 @@ img {
   .menu-item:hover {
     transform: none;
     box-shadow: 0 6px 20px rgba(111, 78, 55, 0.22);
+  }
+
+  .filter-btn {         
+    min-width: 120px;         
+    padding: 0.75rem 1rem;    
   }
 
   /* Buttons: full width */
