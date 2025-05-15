@@ -249,7 +249,7 @@ section:hover {
   object-fit: cover;
   border-radius: 50% 20% 40% 30% / 70% 40% 20% 70%;
   filter: drop-shadow(1px 2px 3px #a17740aa);
-  margin-bottom: 1rem;
+  margin-bottom: 3rem;
   transition: transform 0.5s ease;
 }
 .product:hover img {
@@ -601,6 +601,24 @@ section:hover {
   color: #a37644;
   border-bottom-color: #a37644;
   outline: none;
+}
+/* Menu search */
+#menu-search {
+  display: block;
+  max-width: 400px;
+  width: 90%;
+  margin: 2rem auto 1.5rem;
+  padding: 0.8rem 1rem;
+  font-size: 1.1rem;
+  border: 2px solid var(--color-accent);
+  border-radius: 25px;
+  font-family: var(--font-sans);
+  transition: border-color 0.3s ease;
+}
+#menu-search:focus {
+  border-color: var(--color-primary-dark);
+  outline: none;
+  box-shadow: 0 0 8px var(--color-primary);
 }
 /* Menu Bar */
 .menu-bar {
