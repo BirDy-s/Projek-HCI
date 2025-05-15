@@ -23,8 +23,6 @@ body {
   color: var(--color-text);
   line-height: 1.15;
   font-size: 18px;
-  background-position: bottom right;
-  background-size: 200px 200px;
   text-align: justify;
 }
 h1, h2, h3 {
@@ -1034,7 +1032,7 @@ img {
   /* Body, header, and background adjustments */
   body {
     background-position: bottom right;
-    background-size: 120px 120px;
+    background-size: 120px 120px;   
   }
   header .header-container {
     flex-direction: column;
