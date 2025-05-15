@@ -612,7 +612,7 @@ section:hover {
   font-size: 1.1rem;
   border: 2px solid var(--color-accent);
   border-radius: 25px;
-  font-family: var(--font-sans);
+  font-family: var(--font-serif);
   transition: border-color 0.3s ease;
 }
 #menu-search:focus {
