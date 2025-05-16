@@ -876,7 +876,7 @@ form#order-form {
     6px 6px 24px #c79e5f44,
     inset -6px -6px 15px #fff9e8cc;
   position: relative;
-  font-family: var(--font-sans);
+  font-family: var(--font-serif);
   color: var(--color-primary-dark);
   user-select: none;
   border: 5px double #d4a37388;
