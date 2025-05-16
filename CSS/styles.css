@@ -1081,7 +1081,6 @@ img {
     flex-direction: column;
     padding: 2.5rem 1rem;
     gap: 1.8rem;
-    width: 90%;
     border-radius: 40px 10px 40px 10px / 30px 45px 30px 45px;
   }
   .banner img {
@@ -1105,7 +1104,6 @@ img {
 
   /* Section adjustments */
   section {
-    width: 90%;
     margin: 2rem 1rem;
     padding: 2rem 1.5rem;
     border-radius: 35px 10px 35px 10px / 25px 40px 25px 40px;
@@ -1217,7 +1215,6 @@ img {
   }
   /* Reward Promo Section */
   .reward-promo {
-    width: 90%;
     padding: 2.5rem 1.5rem 3rem 1.5rem;
     border-radius: 45px 20px 45px 20px / 30px 70px 30px 70px;
   }
