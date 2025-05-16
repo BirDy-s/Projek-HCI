@@ -24,6 +24,7 @@ body {
   line-height: 1.15;
   font-size: 18px;
   text-align: justify;
+  position: relative;
 }
 h1, h2, h3 {
   font-weight: 900;
@@ -79,7 +80,8 @@ header {
   background-color: var(--color-primary);
   padding: 1rem 0 1.2rem;
   box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
-  position: sticky;
+  position: fixed;
+  width: 100%;
   top: 0;
   z-index: 100;
   background-image:
@@ -87,6 +89,10 @@ header {
     radial-gradient(circle at 50% 75%, #75533c 7%, transparent 9%);
   background-size: 30px 30px;
   background-repeat: repeat-x;
+}
+
+body{
+  padding-top: 10rem;
 }
 .header-container {
   max-width: 1000px;
@@ -1043,8 +1049,11 @@ img {
 @media screen and (max-width: 768px) {
   /* Body, header, and background adjustments */
   body {
-    background-position: bottom right;
-    background-size: 120px 120px;   
+    padding-top: 10rem; 
+  }
+  header {
+    width: 100vw; 
+    box-sizing: border-box;
   }
   header .header-container {
     flex-direction: column;
@@ -1052,7 +1061,7 @@ img {
   .logo {
     height: 80px;
   }
-  /* Header & Navigation */
+  /* Navigation */
   nav ul {
     flex-direction: row;
     gap: 0.8rem;
@@ -1072,6 +1081,7 @@ img {
     flex-direction: column;
     padding: 2.5rem 1rem;
     gap: 1.8rem;
+    width: 90%;
     border-radius: 40px 10px 40px 10px / 30px 45px 30px 45px;
   }
   .banner img {
@@ -1095,6 +1105,7 @@ img {
 
   /* Section adjustments */
   section {
+    width: 90%;
     margin: 2rem 1rem;
     padding: 2rem 1.5rem;
     border-radius: 35px 10px 35px 10px / 25px 40px 25px 40px;
@@ -1206,6 +1217,7 @@ img {
   }
   /* Reward Promo Section */
   .reward-promo {
+    width: 90%;
     padding: 2.5rem 1.5rem 3rem 1.5rem;
     border-radius: 45px 20px 45px 20px / 30px 70px 30px 70px;
   }

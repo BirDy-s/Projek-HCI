@@ -116,8 +116,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const address = orderForm.address.value.trim();
     const addonInputs = orderForm.querySelectorAll('input[type="number"][name^="addons"]');
 
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
     if(Object.keys(cart).length === 0) {
       alert("⚠️ Your cart is empty. Please add items from the menu before placing the order.");
       return;
@@ -129,8 +127,8 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    if(!emailRegex.test(email)) {
-      alert("📧 Please enter a valid email address.");
+    if(!email.endsWith('@gmail.com')) {
+      alert("📧 Please enter a valid @gmail.com email address.");
       orderForm.email.focus();
       return;
     }
