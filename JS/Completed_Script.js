@@ -56,7 +56,6 @@ document.addEventListener('DOMContentLoaded', () => {
     localStorage.setItem(CART_KEY, JSON.stringify(cart));
   }
 
-  // Add to order on menu page
   menuItems.forEach(item => {
     const addBtn = item.querySelector('.add-order-btn');
     const qtyInput = item.querySelector('.qty-input');
@@ -85,7 +84,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Rewards popup
+
   const popup = document.getElementById('popup');
   const closePopup = document.getElementById('close-popup');
   const downloadPopupBtns = document.querySelectorAll('.download-popup-btn');
@@ -114,7 +113,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // ORDER PAGE LOGIC
   const orderForm = document.getElementById('order-form');
   if(!orderForm) return; 
 
@@ -212,7 +210,6 @@ function renderOrderSummary() {
     const address = orderForm.address.value.trim();
     const addonInputs = orderForm.querySelectorAll('input[type="number"][name^="addons"]');
     const noneAddon = document.getElementById('none-addon');
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 
     if(Object.keys(cart).length === 0) {
@@ -224,8 +221,8 @@ function renderOrderSummary() {
       orderForm.name.focus();
       return;
     }
-    if(!emailRegex.test(email)) {
-      alert("📧 Please enter a valid email address.");
+    if(!email.endsWith('@gmail.com')) {
+      alert("📧 Please enter a valid @gmail.com email address.");
       orderForm.email.focus();
       return;
     }

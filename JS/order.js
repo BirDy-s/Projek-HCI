@@ -126,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
       orderForm.name.focus();
       return;
     }
-
+        
     if(!email.endsWith('@gmail.com')) {
       alert("📧 Please enter a valid @gmail.com email address.");
       orderForm.email.focus();
