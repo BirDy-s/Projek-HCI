@@ -566,12 +566,6 @@ section:hover {
   box-shadow: 0 10px 38px rgba(111, 78, 55, 0.15);
 }
 
-.story-text {
-  flex: 1 1 50%;
-  font-size: 1.1rem;
-  color: #3e2b1a;
-}
-
 /* Download App image icon*/
 .app-buttons {
   display: flex;
