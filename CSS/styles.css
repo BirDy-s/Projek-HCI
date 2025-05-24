@@ -558,12 +558,32 @@ section:hover {
 
 /* Our story */
 .story-container {
-  max-width: 900px;
-  margin: 2rem auto;
-  padding: 2rem;
+  position: relative;
+  padding-left: 2rem;
+  margin: 2rem 0;
+  border-left: 4px solid #6f4e37; 
+}
+
+.story-item {
+  position: relative;
+  padding: 1.5rem 1rem;
+  margin-bottom: 2rem;
   background: #fbf1db;
-  border-radius: 30px 90px 60px 30px;
-  box-shadow: 0 10px 38px rgba(111, 78, 55, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(111, 78, 55, 0.2);
+}
+
+.story-item::before {
+  content: '';
+  position: absolute;
+  left: -1.75rem;  
+  top: 3rem;     
+  width: 16px;
+  height: 16px;
+  background-color: #6f4e37;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #6f4e37;
 }
 
 /* Download App image icon*/
