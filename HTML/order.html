@@ -23,7 +23,9 @@
     </div>
   </header>
   <main>
-    <h4>Your Order Summary</h4>
+    <div class="order-summary">
+      <h4>Your Order Summary</h4>
+    </div>
     <section id="order-summary">
       <!-- Cart items inserted here by JS -->
     </section>
@@ -63,8 +65,10 @@
       </div>
     </fieldset>
 
+    <div class="total-price-container">
       <label for="total-price">Total Price ($):</label>
       <input type="number" id="total-price" name="total-price" value="0.00" readonly aria-readonly="true" />
+    </div>
 
       <button type="submit">Place Order</button>
     </form>
