@@ -607,7 +607,7 @@ section:hover {
   outline: none;
 }
 
-/* == Popup modal enhanced == */
+/*  Popup modal enhanced  */
 .popup {
   position: fixed;
   top: 0; left: 0;
@@ -653,23 +653,24 @@ section:hover {
 
 #close-popup {
   position: absolute;
-  top: 12px; 
-  right: 12px; 
-  font-size: 2.4rem; 
+  top: 12px;
+  right: 12px;
+  font-size: 2.4rem;
   font-weight: 700;
   cursor: pointer;
-  color: var(--color-primary-dark);
+  color: #6f4e37;
   background: transparent;
   border: none;
   padding: 0;
   line-height: 1;
   user-select: none;
-  transition: color 0.3s ease;
-  z-index: 10;
+  transition: color 0.3s ease, transform 0.2s ease;
 }
+
 #close-popup:hover,
 #close-popup:focus {
-  color: var(--color-primary);
+  color: #ff0d00;
+  transform: scale(1.15);
   outline: none;
 }
 
@@ -978,7 +979,7 @@ section:hover {
 .order-summary {
   display: flex;
   justify-content: center; 
-  padding: 20px;
+  margin-top: 2rem;
 }
 /* Form Order */
 form#order-form {
@@ -1071,11 +1072,11 @@ form#order-form input[type="checkbox"] {
 }
 
 .total-price-container {
-  background: #fdfdfd; 
-  border: 2px solid #d4c2b0; 
+  background: --color-accent;
+  border: 2px solid #ac8866; 
   border-radius: 40px;
   padding: 1.5rem 2rem;
-  max-width: 320px;
+  max-width: 700px;
   margin: 2rem auto;
   box-shadow: 0 6px 20px rgba(212, 194, 176, 0.25);
   font-family: 'Georgia', serif;
@@ -1083,7 +1084,7 @@ form#order-form input[type="checkbox"] {
 }
 
 .total-price-container label {
-  color: #6b5840; 
+  color: #6a5338; 
   font-size: 1.1rem;
   margin-bottom: 0.5rem;
   letter-spacing: 0.5px;

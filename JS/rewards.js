@@ -34,13 +34,5 @@ document.addEventListener('DOMContentLoaded', () => {
       document.body.style.overflow = '';
       popup.setAttribute('aria-hidden', 'true');
     });
-
-    popup.addEventListener('click', e => {
-      if(e.target === popup){
-        popup.classList.remove('show');
-        document.body.style.overflow = '';
-        popup.setAttribute('aria-hidden', 'true');
-      }
-    });
   }
 });
